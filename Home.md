@@ -19,6 +19,6 @@
 * ha
 ### [ソフトウェア](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2)
 * yt
-* re
+* [操作画面](操作画面)
 * hau
 * curi
