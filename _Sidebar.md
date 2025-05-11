@@ -1,1 +1,24 @@
-なにこれ
+**Welcome to the CoRE2025_Wiki wiki!**
+# このwikiについて
+こあ2025かいはつでえたをこうかいするうぃきだよ<br>
+サイドバーに項目が増えすぎるのでHOMEに主要ページのリンクをまとめて、主要ページで開発物のリンクをまとめる形式をとってください<br>
+各開発物ごとにページを作成してください。
+
+## ページ一覧
+### [アーキテクチャ](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3)
+* curi
+* yt
+* pi
+* えび
+### [機構](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E6%A9%9F%E6%A7%8B)
+* えび
+* 1
+### [回路](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E5%9B%9E%E8%B7%AF)
+* pi
+* nao
+* ha
+### [ソフトウェア](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2)
+* yt
+* re
+* hau
+* curi
