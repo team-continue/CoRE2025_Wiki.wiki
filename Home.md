@@ -21,5 +21,5 @@
 ### [ソフトウェア](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2)
 * yt
 * [操縦画面](操縦画面)
-* hau
+* [画像処理](画像処理)
 * curi
