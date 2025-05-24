@@ -11,7 +11,7 @@
 * pi
 * えび
 ### [機構](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E6%A9%9F%E6%A7%8B)
-* えび
+* [発射機構](発射機構)
 * 1
 ### [回路](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E5%9B%9E%E8%B7%AF)
 * pi
