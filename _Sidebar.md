@@ -12,7 +12,7 @@ CoRE2025開発データの公開を目的としたWikiです。<br>
 * pi
 * えび
 ### [機構](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E6%A9%9F%E6%A7%8B)
-* えび
+* [発射機構](発射機構)
 * 1
 ### [回路](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E5%9B%9E%E8%B7%AF)
 * pi
@@ -22,5 +22,5 @@ CoRE2025開発データの公開を目的としたWikiです。<br>
 ### [ソフトウェア](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2)
 * yt
 * [操縦画面](操縦画面)
-* hau
+* [画像処理](画像処理)
 * curi
