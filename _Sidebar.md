@@ -10,7 +10,7 @@ CoRE2025開発データの公開を目的としたWikiです。<br>
 * curi
 * yt
 * pi
-* えび
+* [機構概要](機構概要)
 ### [機構](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E6%A9%9F%E6%A7%8B)
 * [発射機構](発射機構)
 * 1
