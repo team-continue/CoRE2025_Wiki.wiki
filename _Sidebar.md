@@ -8,9 +8,9 @@ CoRE2025開発データの公開を目的としたWikiです。<br>
 ## 目次
 ### [アーキテクチャ](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3)
 * curi
-* yt
 * pi
 * [機構概要](機構概要)
+* [チーム運営](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E3%83%81%E3%83%BC%E3%83%A0%E9%81%8B%E5%96%B6)
 ### [機構](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E6%A9%9F%E6%A7%8B)
 * [発射機構](発射機構)
 * 1
