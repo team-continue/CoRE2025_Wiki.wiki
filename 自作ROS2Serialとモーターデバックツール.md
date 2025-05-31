@@ -4,8 +4,8 @@
 pizac
 
 ## プログラム
-[自作ROS2Serial](https://github.com/team-continue/core2025/tree/main/core2025_hardware)
-[モーターデバックツール](https://github.com/team-continue/core2025/tree/main/core2025_tools)
+- [自作ROS2Serial](https://github.com/team-continue/core2025/tree/main/core2025_hardware)
+- [モーターデバックツール](https://github.com/team-continue/core2025/tree/main/core2025_tools)
 
 ## コンセプト
 ros2 runで基板と繋がって，抜けたら勝手に再接続！ﾂﾖﾂﾖUIで楽々デバック🔥
