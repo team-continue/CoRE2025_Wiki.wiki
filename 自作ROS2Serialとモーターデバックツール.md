@@ -1,4 +1,4 @@
-[Home](Home) > [制御](制御) > 自作ROS2Serialとモーターデバックツール
+[Home](Home) > [ソフトウェア](ソフトウェア) > 自作ROS2Serialとモーターデバックツール
 
 ## 著者名
 pizac
