@@ -15,7 +15,7 @@
 * 1
 ### [回路](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E5%9B%9E%E8%B7%AF)
 * [メイン基板と配電基板](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E3%83%A1%E3%82%A4%E3%83%B3%E5%9F%BA%E6%9D%BF%E3%81%A8%E9%85%8D%E9%9B%BB%E5%9F%BA%E6%9D%BF)
-* nao
+* [緊急停止基板](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E7%B7%8A%E6%80%A5%E5%81%9C%E6%AD%A2%E5%9F%BA%E6%9D%BF)
 * [センサレスブラシレスモータドライバ](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%AC%E3%82%B9%E3%83%96%E3%83%A9%E3%82%B7%E3%83%AC%E3%82%B9%E3%83%A2%E3%83%BC%E3%82%BF%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90)
 
 ### [ソフトウェア](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2)
