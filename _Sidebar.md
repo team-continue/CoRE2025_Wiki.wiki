@@ -10,7 +10,7 @@ CoRE2025開発データの公開を目的としたWikiです。<br>
 * curi
 * [自作ROS2Serialとモーターデバックツール]
 * [機構概要](機構概要)
-* [チーム運営](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E3%83%81%E3%83%BC%E3%83%A0%E9%81%8B%E5%96%B6)
+* [チーム運営](チーム運営)
 ### [機構](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E6%A9%9F%E6%A7%8B)
 * [発射機構](発射機構)
 * 1
@@ -20,7 +20,7 @@ CoRE2025開発データの公開を目的としたWikiです。<br>
 * [センサレスブラシレスモータドライバ](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%AC%E3%82%B9%E3%83%96%E3%83%A9%E3%82%B7%E3%83%AC%E3%82%B9%E3%83%A2%E3%83%BC%E3%82%BF%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90)
 
 ### [ソフトウェア](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2)
-* yt
+* [発射機能](発射機能)
 * [操縦画面](操縦画面)
 * [画像処理](画像処理)
 * curi
