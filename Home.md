@@ -12,7 +12,7 @@
 * [チーム運営](チーム運営)
 ### [機構](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E6%A9%9F%E6%A7%8B)
 * [発射機構](発射機構)
-* 1
+* [足回り(one杉)](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E8%B6%B3%E5%9B%9E%E3%82%8A%EF%BC%88one%E6%9D%89%EF%BC%89)
 ### [回路](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E5%9B%9E%E8%B7%AF)
 * [メイン基板と配電基板](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E3%83%A1%E3%82%A4%E3%83%B3%E5%9F%BA%E6%9D%BF%E3%81%A8%E9%85%8D%E9%9B%BB%E5%9F%BA%E6%9D%BF)
 * [緊急停止基板](https://github.com/team-continue/CoRE2025_Wiki/wiki/%E7%B7%8A%E6%80%A5%E5%81%9C%E6%AD%A2%E5%9F%BA%E6%9D%BF)
